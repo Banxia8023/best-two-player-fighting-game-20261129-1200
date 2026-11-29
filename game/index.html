@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — a two-player fighting game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #120a1e; height: 100%; }
+  body { display: block; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); margin: 0 auto; }
+  canvas { display: block; width: 100%; height: auto; background: #1c1440; }
+  #help { color: #cbb8e8; font: 14px/1.5 system-ui, sans-serif; text-align: center; padding: 10px; }
+  #help b { color: #ffd23d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>P1</b> A/D move · W jump · S block · F punch · G kick · H special &nbsp;&nbsp;·&nbsp;&nbsp;
+    <b>P2</b> ←/→ move · ↑ jump · ↓ block · , punch · . kick · / special<br>
+    Fill your meter to unleash a special. First to win 2 rounds takes the match.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
